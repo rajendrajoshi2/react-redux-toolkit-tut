@@ -94,7 +94,7 @@ export default function Cart() {
             </Button>
             <div>
               <h5 className="py-2 m-0" style={{ textAlign: "right" }}>
-                Total Amount: $
+                Total Amount : $
                 {cartItem
                   .reduce(
                     (sum, item) =>
